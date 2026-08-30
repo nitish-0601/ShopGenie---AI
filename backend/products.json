@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "name": "Lenovo IdeaPad Slim 5",
+    "price": 55999,
+    "rating": 4.5,
+    "category": "Laptop",
+    "emoji": "💻",
+    "description": "16GB RAM, powerful processor and long battery life."
+  },
+  {
+    "id": 2,
+    "name": "HP 15s",
+    "price": 52499,
+    "rating": 4.3,
+    "category": "Laptop",
+    "emoji": "💻",
+    "description": "Reliable laptop suitable for coding and college work."
+  },
+  {
+    "id": 3,
+    "name": "ASUS Vivobook 15",
+    "price": 48999,
+    "rating": 4.2,
+    "category": "Laptop",
+    "emoji": "💻",
+    "description": "Affordable laptop with good performance and portability."
+  },
+  {
+    "id": 4,
+    "name": "Samsung Galaxy M35",
+    "price": 19999,
+    "rating": 4.4,
+    "category": "Phone",
+    "emoji": "📱",
+    "description": "Large battery, good display and capable camera system."
+  },
+  {
+    "id": 5,
+    "name": "OnePlus Nord CE",
+    "price": 23999,
+    "rating": 4.5,
+    "category": "Phone",
+    "emoji": "📱",
+    "description": "Smooth performance with fast charging and good camera."
+  },
+  {
+    "id": 6,
+    "name": "Realme Buds Air",
+    "price": 2499,
+    "rating": 4.3,
+    "category": "Earbuds",
+    "emoji": "🎧",
+    "description": "Wireless earbuds with low latency and good battery life."
+  },
+  {
+    "id": 7,
+    "name": "Boat Airdopes",
+    "price": 1799,
+    "rating": 4.2,
+    "category": "Earbuds",
+    "emoji": "🎧",
+    "description": "Affordable wireless earbuds suitable for daily use."
+  }
+]
