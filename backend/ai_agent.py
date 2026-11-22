@@ -78,10 +78,10 @@ Rules:
         # GEMINI INTERACTIONS API
         # ==========================================
 
-        interaction = client.interactions.create(
-            model="gemini-3.6-flash",
-            input=prompt
-        )
+        response = client.models.generate_content(
+    model="gemini-3.5-flash-lite",
+    contents=prompt
+)
 
         print(
             "Gemini response received!",
@@ -92,7 +92,7 @@ Rules:
         # GET TEXT RESPONSE
         # ==========================================
 
-        text = interaction.output_text.strip()
+        text = response.text.strip()
 
         print(
             "Gemini raw response:",
